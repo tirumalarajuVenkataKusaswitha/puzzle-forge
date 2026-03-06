@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #  Puzzle Forge
 
 > A dynamic word search puzzle generator and interactive game built with React. Create custom word search puzzles with flexible difficulty levels and word placement directions, then challenge yourself to find all the hidden words!
@@ -303,3 +304,36 @@ This project is open source and available for personal and educational use.
 Feel free to fork this repository and submit pull requests with improvements!
 
 **Happy puzzling!** 
+=======
+**Word Search Puzzle Generator**
+
+A React-based Word Search Puzzle Generator that allows users to generate custom word search puzzles dynamically. Users can input their own list of words, generate a puzzle grid, and solve the puzzle by finding hidden words.
+
+  This project demonstrates the use of React components, state management, and dynamic grid generation to build an interactive puzzle game.
+
+**Features**
+
+1. Generate word search puzzles dynamically
+
+2. Add custom words to generate puzzles
+
+3. Random placement of words in the grid
+
+4. Interactive puzzle grid
+
+5. Responsive UI
+
+6. Built using modern React functional components
+
+7. Uses React Hooks (useState, useEffect)
+
+**Tech Stack**
+
+**Frontend:** React.js
+
+**Language:** JavaScript (ES6+)
+
+**Styling**: CSS
+
+**Build Tool:** Vite / Create React App
+>>>>>>> 12447cdbc3596c5296aa5c1f6af1e66716e3f9d2
