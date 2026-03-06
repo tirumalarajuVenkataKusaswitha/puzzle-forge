@@ -1,0 +1,85 @@
+.puzzle-type-container {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.12), rgba(118, 75, 162, 0.08));
+  padding: 24px;
+  border-radius: 14px;
+  border: 2px solid rgba(102, 126, 234, 0.25);
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.15);
+}
+
+.puzzle-type-container:hover {
+  border-color: rgba(102, 126, 234, 0.4);
+  box-shadow: 0 12px 32px rgba(102, 126, 234, 0.25);
+  transform: translateY(-2px);
+}
+
+.puzzle-type-container h3 {
+  margin: 0 0 20px 0;
+  color: #667eea;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  text-shadow: 0 2px 6px rgba(102, 126, 234, 0.15);
+}
+
+.type-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.type-option {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  background-color: rgba(30, 30, 50, 0.5);
+  border: 2px solid rgba(102, 126, 234, 0.25);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  backdrop-filter: blur(8px);
+  color: #e0e0e0;
+}
+
+.type-option:hover {
+  border-color: #667eea;
+  background-color: rgba(102, 126, 234, 0.1);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+.type-option input[type='radio'] {
+  margin-right: 10px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+.type-option:has(input[type='radio']:checked) {
+  border-color: #764ba2;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.25), rgba(118, 75, 162, 0.15));
+  font-weight: 700;
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+  transform: translateY(-3px) scale(1.04);
+}
+
+.type-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.type-name {
+  font-weight: 600;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+.type-description {
+  font-size: 13px;
+  color: #a0a0b0;
+  font-weight: 400;
+}
+
